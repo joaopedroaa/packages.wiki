@@ -333,9 +333,6 @@ nitrogen
 nnn
 noto-fonts-emoji
 ntp
-nvidia
-nvidia-settings
-nvidia-utils
 nvm
 obs-studio
 ocaml
